@@ -1,0 +1,50 @@
+name: Task
+description: Track a specific engineering, operational, or documentation outcome
+type: Task
+projects:
+  - ARGOS-Performance/1
+body:
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Required outcome
+      description: What concrete result must this task produce?
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: Why is this work needed now, and what existing behavior or documentation is relevant?
+    validations:
+      required: true
+
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: List the observable conditions required to close this task.
+      placeholder: |
+        - [ ] ...
+        - [ ] ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Dependencies and constraints
+      description: Link blockers, parent work, decisions, specifications, or external constraints.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Submission checks
+      options:
+        - label: I searched for an existing issue covering the same work.
+          required: true
+        - label: The task is small enough to complete without becoming an open-ended workstream.
+          required: true

@@ -1,0 +1,63 @@
+name: Feature
+description: Propose a concrete user or system capability
+type: Feature
+projects:
+  - ARGOS-Performance/1
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Describe the problem and desired outcome before proposing implementation details.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What limitation or unmet need exists, and who experiences it?
+    validations:
+      required: true
+
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Desired outcome
+      description: What should become possible when this feature is complete?
+    validations:
+      required: true
+
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: List observable conditions that must be true for this feature to be accepted.
+      placeholder: |
+        - [ ] ...
+        - [ ] ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: non_goals
+    attributes:
+      label: Non-goals
+      description: What related behavior is intentionally outside this feature?
+    validations:
+      required: false
+
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Dependencies and constraints
+      description: Link known blockers, decisions, specifications, integrations, or external constraints.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Submission checks
+      options:
+        - label: I searched for an existing issue covering the same outcome.
+          required: true
+        - label: This proposal describes an outcome rather than a speculative implementation plan.
+          required: true
