@@ -1,0 +1,73 @@
+name: Bug
+description: Report behavior that is incorrect or unexpectedly broken
+type: Bug
+projects:
+  - ARGOS-Performance/1
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Describe the smallest observable problem. Do not include credentials, tokens, personal data, or other secrets.
+
+  - type: textarea
+    id: observed
+    attributes:
+      label: Observed behavior
+      description: What happened, including the relevant user or system workflow?
+      placeholder: Describe the incorrect behavior and where it occurs.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: What should happen instead?
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction
+      description: Provide the smallest reliable reproduction. If it is intermittent, say so and describe the pattern.
+      placeholder: |
+        1. Start from...
+        2. Perform...
+        3. Observe...
+    validations:
+      required: true
+
+  - type: textarea
+    id: impact
+    attributes:
+      label: Impact
+      description: Who or what is affected, and what can no longer be done safely or correctly?
+    validations:
+      required: true
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Include the relevant application, version or commit, browser, device, and environment when known.
+    validations:
+      required: false
+
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: Add sanitized logs, screenshots, traces, or links that help establish the problem.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Submission checks
+      options:
+        - label: I searched for an existing issue describing the same problem.
+          required: true
+        - label: I removed credentials, tokens, personal data, and other secrets from the report.
+          required: true

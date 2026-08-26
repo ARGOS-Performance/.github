@@ -1,0 +1,70 @@
+name: Initiative
+description: Define a large outcome delivered through multiple related issues
+type: Initiative
+projects:
+  - ARGOS-Performance/1
+body:
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Outcome
+      description: What meaningful product, operational, or organizational outcome should this initiative deliver?
+    validations:
+      required: true
+
+  - type: textarea
+    id: success
+    attributes:
+      label: Success criteria
+      description: How will we know that the initiative achieved its intended outcome?
+      placeholder: |
+        - [ ] ...
+        - [ ] ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      description: What capabilities and repository responsibilities belong inside this initiative?
+    validations:
+      required: true
+
+  - type: textarea
+    id: non_goals
+    attributes:
+      label: Non-goals
+      description: What adjacent work is explicitly outside this initiative?
+    validations:
+      required: true
+
+  - type: textarea
+    id: deliverables
+    attributes:
+      label: Expected child deliverables
+      description: List the known repository-local Features, Tasks, Research, or other child issues.
+      placeholder: |
+        - [ ] Backend outcome
+        - [ ] Frontend outcome
+        - [ ] Engine or operational outcome
+    validations:
+      required: true
+
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Dependencies and risks
+      description: Link known blockers, decisions, specifications, external dependencies, and material risks.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Submission checks
+      options:
+        - label: This is a multi-deliverable outcome rather than a single large implementation task.
+          required: true
+        - label: Repository-specific implementation will be tracked through child issues.
+          required: true

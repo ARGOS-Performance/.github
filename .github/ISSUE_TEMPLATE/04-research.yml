@@ -1,0 +1,55 @@
+name: Research
+description: Resolve uncertainty before committing to implementation
+type: Research
+projects:
+  - ARGOS-Performance/1
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Question
+      description: What specific uncertainty must be resolved?
+    validations:
+      required: true
+
+  - type: textarea
+    id: decision
+    attributes:
+      label: Required output
+      description: What decision, evidence, recommendation, or artifact must this research produce?
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: Why does the uncertainty matter, and what work is waiting on the result?
+    validations:
+      required: true
+
+  - type: textarea
+    id: constraints
+    attributes:
+      label: Constraints and sources
+      description: Record authoritative sources, safety boundaries, assumptions, and time constraints.
+    validations:
+      required: false
+
+  - type: textarea
+    id: completion
+    attributes:
+      label: Completion criteria
+      description: What evidence will be sufficient to conclude the investigation?
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Submission checks
+      options:
+        - label: The question is bounded and can produce a concrete conclusion.
+          required: true
+        - label: Implementation work will be tracked separately after the research concludes.
+          required: true
