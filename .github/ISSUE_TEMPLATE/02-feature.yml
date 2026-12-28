@@ -37,10 +37,18 @@ body:
       required: true
 
   - type: textarea
-    id: non_goals
+    id: out_of_scope
     attributes:
-      label: Non-goals
-      description: What related behavior is intentionally outside this feature?
+      label: Out of scope
+      description: What related behavior is intentionally outside this feature? Link the issue that owns it, or write "None".
+    validations:
+      required: true
+
+  - type: textarea
+    id: verify
+    attributes:
+      label: Verify
+      description: List the exact commands to run and the result each must give. Label a check that needs a person, a device or a screen "Manual", and say what they should see.
     validations:
       required: false
 
@@ -48,7 +56,7 @@ body:
     id: dependencies
     attributes:
       label: Dependencies and constraints
-      description: Link known blockers, decisions, specifications, integrations, or external constraints.
+      description: Link known blockers, decisions, specifications, integrations, or external constraints. After creating the issue, also add each blocking issue as a "blocked by" relationship.
     validations:
       required: false
 
